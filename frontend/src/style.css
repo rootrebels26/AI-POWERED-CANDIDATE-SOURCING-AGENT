@@ -1,0 +1,59 @@
+:root {
+  --nitya-primary: #1e40af;
+  --nitya-primary-hover: #1d4ed8;
+  --nitya-bg: #ffffff;
+  --nitya-surface: #f8fafc;
+  --nitya-border: #e2e8f0;
+  --nitya-text: #0f172a;
+  --nitya-muted: #64748b;
+}
+
+body {
+  background-color: var(--nitya-surface);
+  color: var(--nitya-text);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  margin: 0;
+}
+
+.app-shell {
+  display: flex;
+  min-height: 100vh;
+}
+
+.main-content {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.page-container {
+  padding: 1.5rem;
+  flex: 1;
+}
+
+.card {
+  background-color: var(--nitya-bg);
+  border: 1px solid var(--nitya-border);
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+  border-radius: 0.5rem;
+}
+
+.btn-primary {
+  background-color: var(--nitya-primary);
+  border-color: var(--nitya-primary);
+}
+
+.btn-primary:hover {
+  background-color: var(--nitya-primary-hover);
+  border-color: var(--nitya-primary-hover);
+}
+
+.table th {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--nitya-muted);
+  background-color: var(--nitya-surface);
+  border-bottom: 1px solid var(--nitya-border);
+}
